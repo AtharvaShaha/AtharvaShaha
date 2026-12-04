@@ -10,7 +10,7 @@
  
 🔭 I’m currently working on **ML Projects**
  
-🌱 I’m currently learning **Cloud Computing**
+🌱 I’m currently learning **Deep Learning**
 
 🎆 How to reach me **atharvaashaha@gmail.com**
 
